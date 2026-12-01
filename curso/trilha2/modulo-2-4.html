@@ -2,13 +2,14 @@
 
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Módulo 2.4 — Composiçêo de cenas | HyperFrames · ARCKHÉ AI</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -38,16 +39,16 @@
     html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5,150,105,0.08); }
     html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,0.08); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217,119,6,0.08); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
     html:not(.dark) .text-emerald-300 { color: #059669; }
@@ -73,9 +74,9 @@
     }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/arckhe-/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/arckhe-/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/arckhe-/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <!-- NAV -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -150,7 +151,7 @@
 <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1"></stop>
 </lineargradient>
 <lineargradient id="m24-cyan" x1="0%" x2="100%" y1="0%" y2="0%">
-<stop offset="0%" style="stop-color:#38bdf8;stop-opacity:1"></stop>
+<stop offset="0%" style="stop-color:#697B93;stop-opacity:1"></stop>
 <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1"></stop>
 </lineargradient>
 <filter height="140%" id="m24-glow" width="140%" x="-20%" y="-20%">
@@ -171,12 +172,12 @@
 <rect fill="#0e1622" filter="url(#m24-glow)" height="52" rx="8" stroke="url(#m24-blue)" stroke-width="2" width="120" x="150" y="100"></rect>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="210" y="122">AUDIO[]</text>
 <text fill="#7db8f7" font-family="Inter,sans-serif" font-size="8.5" text-anchor="middle" x="210" y="136">fonte única · ffprobe</text>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="7.5" text-anchor="middle" x="210" y="146">LEAD=0.5 · TAIL=0.9 · FADE=0.45</text>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="7.5" text-anchor="middle" x="210" y="146">LEAD=0.5 · TAIL=0.9 · FADE=0.45</text>
 <!-- Left branch: HTML attributes -->
-<path class="m24-flow" d="M150 126 L70 126" fill="none" stroke="#38bdf8" stroke-dasharray="5,3" stroke-width="1.5"></path>
-<polygon fill="#38bdf8" points="70,122 62,126 70,130"></polygon>
-<rect fill="#0a1a2e" height="36" rx="6" stroke="#38bdf8" stroke-width="1.5" width="58" x="4" y="108"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="8" font-weight="600" text-anchor="middle" x="33" y="123">data-start</text>
+<path class="m24-flow" d="M150 126 L70 126" fill="none" stroke="#697B93" stroke-dasharray="5,3" stroke-width="1.5"></path>
+<polygon fill="#697B93" points="70,122 62,126 70,130"></polygon>
+<rect fill="#0a1a2e" height="36" rx="6" stroke="#697B93" stroke-width="1.5" width="58" x="4" y="108"></rect>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="8" font-weight="600" text-anchor="middle" x="33" y="123">data-start</text>
 <text fill="#7db8f7" font-family="Inter,sans-serif" font-size="7.5" text-anchor="middle" x="33" y="133">data-duration</text>
 <text fill="#4d8fa8" font-family="Inter,sans-serif" font-size="7" text-anchor="middle" x="33" y="141">.scene .clip</text>
 <!-- Right branch: GSAP tweens -->
@@ -187,10 +188,10 @@
 <text fill="#7db8f7" font-family="Inter,sans-serif" font-size="7.5" text-anchor="middle" x="385" y="133">GSAP tweens</text>
 <text fill="#4d8fa8" font-family="Inter,sans-serif" font-size="7" text-anchor="middle" x="385" y="141">scene-inner</text>
 <!-- Top: sceneN HTML -->
-<path d="M210 100 L210 62" fill="none" stroke="#38bdf8" stroke-dasharray="5,3" stroke-width="1.5"></path>
-<polygon fill="#38bdf8" points="206,62 210,54 214,62"></polygon>
-<rect fill="#0a1a2e" height="30" rx="6" stroke="#38bdf8" stroke-width="1.5" width="106" x="157" y="24"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="210" y="36">sceneN() + BODIES</text>
+<path d="M210 100 L210 62" fill="none" stroke="#697B93" stroke-dasharray="5,3" stroke-width="1.5"></path>
+<polygon fill="#697B93" points="206,62 210,54 214,62"></polygon>
+<rect fill="#0a1a2e" height="30" rx="6" stroke="#697B93" stroke-width="1.5" width="106" x="157" y="24"></rect>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="210" y="36">sceneN() + BODIES</text>
 <text fill="#7db8f7" font-family="Inter,sans-serif" font-size="7.5" text-anchor="middle" x="210" y="48">HTML de cada cena</text>
 <!-- Bottom: CAPTIONS -->
 <path d="M210 152 L210 192" fill="none" stroke="#60a5fa" stroke-dasharray="5,3" stroke-width="1.5"></path>
@@ -199,22 +200,22 @@
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle" x="210" y="212">CAPTIONS[]</text>
 <text fill="#7db8f7" font-family="Inter,sans-serif" font-size="7.5" text-anchor="middle" x="210" y="224">legenda por cena · cap-N</text>
 <!-- bottom row outputs -->
-<rect fill="#0c1a1a" height="26" opacity=".8" rx="5" stroke="#38bdf8" stroke-width="1" width="58" x="4" y="206"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="7.5" font-weight="600" text-anchor="middle" x="33" y="217">index.html</text>
+<rect fill="#0c1a1a" height="26" opacity=".8" rx="5" stroke="#697B93" stroke-width="1" width="58" x="4" y="206"></rect>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="7.5" font-weight="600" text-anchor="middle" x="33" y="217">index.html</text>
 <text fill="#4d8fa8" font-family="Inter,sans-serif" font-size="6.5" text-anchor="middle" x="33" y="226">node build-index.mjs</text>
 <rect fill="#0c1a1a" height="26" opacity=".8" rx="5" stroke="#60a5fa" stroke-width="1" width="58" x="356" y="206"></rect>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="7.5" font-weight="600" text-anchor="middle" x="385" y="217">MP4 ✓</text>
 <text fill="#4d8fa8" font-family="Inter,sans-serif" font-size="6.5" text-anchor="middle" x="385" y="226">sempre sincronizado</text>
 <!-- connectors bottom -->
-<path d="M33 152 L33 206" fill="none" opacity=".5" stroke="#38bdf8" stroke-dasharray="3,2" stroke-width="1"></path>
+<path d="M33 152 L33 206" fill="none" opacity=".5" stroke="#697B93" stroke-dasharray="3,2" stroke-width="1"></path>
 <path d="M385 152 L385 206" fill="none" opacity=".5" stroke="#60a5fa" stroke-dasharray="3,2" stroke-width="1"></path>
 <!-- title -->
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="9" font-weight="800" text-anchor="middle" x="210" y="250">AUDIO[] → timing único → áudio e animaçêo sempre batidos</text>
 <!-- pulse dots -->
-<circle class="m24-pulse" cx="20" cy="20" fill="#38bdf8" opacity=".7" r="2"></circle>
+<circle class="m24-pulse" cx="20" cy="20" fill="#697B93" opacity=".7" r="2"></circle>
 <circle class="m24-pulse2" cx="400" cy="20" fill="#60a5fa" opacity=".7" r="2"></circle>
 <circle class="m24-pulse3" cx="20" cy="240" fill="#60a5fa" opacity=".7" r="2"></circle>
-<circle class="m24-pulse" cx="400" cy="240" fill="#38bdf8" opacity=".7" r="2"></circle>
+<circle class="m24-pulse" cx="400" cy="240" fill="#697B93" opacity=".7" r="2"></circle>
 </svg>
 </div>
 </div>
