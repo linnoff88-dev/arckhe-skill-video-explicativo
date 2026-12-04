@@ -9,7 +9,7 @@ framework [HyperFrames](https://github.com/heygen-com/hyperframes) — animados,
 
 > Este projeto nasceu de um vídeo que foi, ele mesmo, **feito por uma Skill**.
 
-**Versão da Skill:** `v1.10.3` · esquema `v1.yy.xxx` (yy = recurso, xxx = bug) · histórico em [`skill/video-explicativo/CHANGELOG.md`](skill/video-explicativo/CHANGELOG.md).
+**Versão da Skill:** `v1.10.3` · esquema `v1.yy.xxx` (yy = recurso, xxx = bug) · histórico em [`https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/).
 
 ---
 
@@ -17,8 +17,8 @@ framework [HyperFrames](https://github.com/heygen-com/hyperframes) — animados,
 
 A Skill `video-explicativo` está incluída neste repositório:
 
-- **Pasta navegável:** [`skill/video-explicativo/`](skill/video-explicativo/)
-- **Download (.zip):** [`downloads/video-explicativo.zip`](downloads/video-explicativo.zip)
+- **Pasta navegável:** [`https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/)
+- **Download (.zip):** [`https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/)
 
 ### Instalação
 
@@ -35,7 +35,7 @@ cp -r skill/video-explicativo .claude/skills/
 Ou baixe e descompacte o `.zip`:
 
 ```bash
-unzip downloads/video-explicativo.zip -d ~/.claude/skills/
+unzip https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/ -d ~/.claude/skills/
 ```
 
 ### Como usar
@@ -67,8 +67,8 @@ Roda 100% local, sem chave de API. Você precisa de:
 7. **Validação** — `hyperframes lint` + `inspect` (0 erros de layout).
 8. **Render** — gera **16:9** e **9:16** em `--quality high`, sempre terminando com a **cena de CTA do ARCKHÉ AI**.
 
-> Detalhes completos no [`skill/video-explicativo/SKILL.md`](skill/video-explicativo/SKILL.md) e nas
-> [`references/`](skill/video-explicativo/references/) (pipeline, house style, gotchas).
+> Detalhes completos no [`https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/SKILL.md`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/SKILL.md) e nas
+> [`references/`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/references/) (pipeline, house style, gotchas).
 
 ### Stack
 - **HyperFrames** — HTML → MP4 via Chrome headless + FFmpeg
@@ -83,9 +83,9 @@ A Skill tem **padrões fixos** (CTA do ARCKHÉ AI, paleta dark âmbar, voz, form
 
 - **Por vídeo** (recomendado): a Skill copia o template como `build-index.mjs` no seu projeto — edite lá, sem alterar a Skill.
 - **Mudar o padrão de todos os vídeos**: edite os arquivos da Skill em
-  [`skill/video-explicativo/scripts/`](skill/video-explicativo/scripts/) (e reinstale).
+  [`https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/scripts/`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/scripts/) (e reinstale).
 
-> Arquivo principal: [`scripts/composition-template.mjs`](skill/video-explicativo/scripts/composition-template.mjs)
+> Arquivo principal: [`scripts/composition-template.mjs`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/scripts/composition-template.mjs)
 > (no projeto, vira `build-index.mjs`).
 
 ### 1. Mudar a CTA (ARCKHÉ AI → outra marca/URL)
@@ -108,7 +108,7 @@ const CTA = {
 
 - `b1` = parte clara (creme), `b2` + `bdotsep` = parte âmbar (accent). Edite o texto dentro dos spans.
 - `cta-eyebrow` = "CONTINUA EM"; `cta-url` = a URL exibida.
-- **Narração da CTA**: é o último `sN.wav` do projeto — edite o `.txt` correspondente e gere o WAV de novo (expanda a URL pra fala, ex.: "sua marca ponto com"), e ajuste `CTA.audio` com a duração real. Veja [`scripts/narration-template.sh`](skill/video-explicativo/scripts/narration-template.sh).
+- **Narração da CTA**: é o último `sN.wav` do projeto — edite o `.txt` correspondente e gere o WAV de novo (expanda a URL pra fala, ex.: "sua marca ponto com"), e ajuste `CTA.audio` com a duração real. Veja [`scripts/narration-template.sh`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/scripts/narration-template.sh).
 - **Estilo da CTA**: regras CSS `.cta-eyebrow` / `.cta-brand` / `.cta-url` (tamanho da marca, glow etc.) no mesmo arquivo.
 - Para **remover** a CTA: troque `const ALL = [...SCENES, CTA]` por `const ALL = [...SCENES]`. (O padrão da casa é **sempre manter** a CTA.)
 
@@ -123,18 +123,18 @@ Tokens CSS no topo do `composition-template.mjs` (bloco `:root`):
 ```
 
 Troque `--accent`/`--accent2` para mudar a cor de destaque em todas as cenas. Referência completa em
-[`references/house-style.md`](skill/video-explicativo/references/house-style.md).
+[`references/house-style.md`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/references/house-style.md).
 
 ### 3. Fontes
 
 Padrão: **Sora** (títulos), **Inter** (corpo), **JetBrains Mono** (código/URLs), baixadas localmente por
-[`scripts/fetch-fonts.mjs`](skill/video-explicativo/scripts/fetch-fonts.mjs). Edite a lista nesse script
+[`scripts/fetch-fonts.mjs`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/scripts/fetch-fonts.mjs). Edite a lista nesse script
 para trocar as famílias (use sempre fontes locais `@font-face` — Google Fonts CDN some no render).
 
 ### 4. Voz da narração (TTS)
 
 Default = **voz `bella` (arckhevox)**; **Kokoro `pf_dora` é fallback** automático. Definida em
-[`scripts/narration-template.sh`](skill/video-explicativo/scripts/narration-template.sh) (variáveis no topo):
+[`scripts/narration-template.sh`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/scripts/narration-template.sh) (variáveis no topo):
 
 ```bash
 # bella (arckhevox) — grava generated.wav, o template renomeia para sN.wav:
@@ -170,11 +170,11 @@ const MUSIC = "assets/audio/bg.mp3"; // null = sem música
 const MUSIC_VOL = 0.14;              // 0–1 (deixe a narração na frente)
 ```
 
-Use um arquivo **≥ a duração do vídeo**. Vídeo/imagem como b-roll: ver [`references/clips-midia.md`](skill/video-explicativo/references/clips-midia.md).
+Use um arquivo **≥ a duração do vídeo**. Vídeo/imagem como b-roll: ver [`references/clips-midia.md`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/references/clips-midia.md).
 
 ### 8. Movimento / animação
 
-O movimento é um **estilo definido**: toda cena compõe a partir do vocabulário `M.*` no gerador (`reveal`, `sweep`, `type`, `float`, `pulse`, `glow`, `countUp`…), com **mid-scene activity** (câmera Ken Burns) e deslocamentos que se ajustam ao formato (9:16 mais contido). Para mudar o "jeito" do movimento, ajuste os presets em `M` — não escreva tweens soltos. Catálogo e princípios em [`references/motion.md`](skill/video-explicativo/references/motion.md).
+O movimento é um **estilo definido**: toda cena compõe a partir do vocabulário `M.*` no gerador (`reveal`, `sweep`, `type`, `float`, `pulse`, `glow`, `countUp`…), com **mid-scene activity** (câmera Ken Burns) e deslocamentos que se ajustam ao formato (9:16 mais contido). Para mudar o "jeito" do movimento, ajuste os presets em `M` — não escreva tweens soltos. Catálogo e princípios em [`references/motion.md`](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/references/motion.md).
 
 ---
 
@@ -204,7 +204,7 @@ curso/
   trilha1..4/
     index.html             # Índice da trilha (mapa + módulos)
     modulo-X-Y.html        # Páginas de módulo (17 no total)
-skill/video-explicativo/   # A Skill, navegável (SKILL.md + scripts + references)
+https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/   # A Skill, navegável (SKILL.md + scripts + references)
 downloads/                 # video-explicativo.zip (a Skill empacotada)
 ```
 
@@ -215,7 +215,7 @@ Conteúdo do [**ARCKHÉ AI**](https://linnoff88-dev.github.io/arckhe-skill-video
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/cursos/129-hyperframes-videos-explicativos-com-claude-code/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-skill-video-explicativo/)
 <!-- /arckhe-backlink:v1 -->
